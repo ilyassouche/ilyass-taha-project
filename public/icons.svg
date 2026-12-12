@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b" />
+      <stop offset="55%" stop-color="#14285b" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="8" y="8" width="184" height="184" rx="44" fill="url(#bgGrad)" />
+
+  
+  <path d="M54 96 V142 C54 150 60 156 68 156 H132 C140 156 146 150 146 142 V96" fill="none" stroke="url(#houseGrad)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M38 104 L95 57 C98 54.5 102 54.5 105 57 L162 104" fill="none" stroke="#2563eb" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M100 56 L146 93" fill="none" stroke="#1d4ed8" stroke-width="16" stroke-linecap="round" />
+
+  
+  <path d="M92 98 L112 118 L158 72" fill="none" stroke="#f97316" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter" />
+  <path d="M95 95 L112 112 L154 70" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" />
+
+  
+  <polygon points="100,104 76,158 100,145" fill="#ffffff" />
+  <polygon points="100,104 124,158 100,145" fill="#f97316" />
+</svg>
